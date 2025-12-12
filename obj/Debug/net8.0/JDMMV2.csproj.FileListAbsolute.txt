@@ -1,0 +1,14 @@
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\bin\Debug\net8.0\JDMMV2.exe
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\bin\Debug\net8.0\JDMMV2.deps.json
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\bin\Debug\net8.0\JDMMV2.runtimeconfig.json
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\bin\Debug\net8.0\JDMMV2.dll
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\bin\Debug\net8.0\JDMMV2.pdb
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.dll
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\refint\JDMMV2.dll
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.pdb
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\JDMMV2.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Bureau\csharp\JDMMV2\obj\Debug\net8.0\ref\JDMMV2.dll
